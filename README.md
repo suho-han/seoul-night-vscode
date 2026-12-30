@@ -12,8 +12,10 @@ A dark theme inspired by Seoul at night, covering the workbench, syntax, diff an
 
 ## 설치
 
-1. `.vsix` 파일을 받아 명령 팔레트에서 **Extensions: Install from VSIX...**로 설치합니다.
-2. **Preferences: Color Theme**에서 **Seoul Night**을 고릅니다.
+1. VS Code 확장 탭에서 **Seoul Night**을 검색해 설치합니다. [마켓플레이스](https://marketplace.visualstudio.com/items?itemName=suho-han.seoul-night)에서도 설치할 수 있습니다.
+2. 명령 팔레트의 **Preferences: Color Theme**에서 **Seoul Night**을 고릅니다.
+
+`.vsix` 파일로 설치하려면 명령 팔레트에서 **Extensions: Install from VSIX**를 실행합니다.
 
 ## 추천 글꼴
 
