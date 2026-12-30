@@ -1,0 +1,6 @@
+.git
+.gitignore
+.vscode/**
+*.vsix
+images/workspace.png
+images/diff.png

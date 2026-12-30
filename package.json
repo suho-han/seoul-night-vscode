@@ -1,0 +1,20 @@
+{
+  "name": "seoul-night",
+  "displayName": "Seoul Night",
+  "description": "서울의 밤을 담은 다크 테마 · A dark theme inspired by Seoul at night",
+  "version": "0.1.0",
+  "publisher": "suho-han",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": { "color": "#11151e", "theme": "dark" },
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "keywords": ["theme", "color-theme", "dark", "seoul", "korea"],
+  "repository": { "type": "git", "url": "https://github.com/suho-han/seoul-night-vscode.git" },
+  "bugs": { "url": "https://github.com/suho-han/seoul-night-vscode/issues" },
+  "contributes": {
+    "themes": [
+      { "label": "Seoul Night", "uiTheme": "vs-dark", "path": "./themes/seoul-night-color-theme.json" }
+    ]
+  }
+}
