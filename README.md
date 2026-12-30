@@ -6,16 +6,26 @@
 
 A dark theme inspired by Seoul at night, covering the workbench, syntax, diff and terminal colors.
 
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=suho-han.seoul-night"><img src="images/install-in-vscode.png" height="92" alt="Install this theme in VS Code"></a>
+</p>
+
 ![편집기와 터미널](images/workspace.png)
 
 ![변경 비교](images/diff.png)
 
 ## 설치
 
-1. VS Code 확장 탭에서 **Seoul Night**을 검색해 설치합니다. [마켓플레이스](https://marketplace.visualstudio.com/items?itemName=suho-han.seoul-night)에서도 설치할 수 있습니다.
-2. 명령 팔레트의 **Preferences: Color Theme**에서 **Seoul Night**을 고릅니다.
+1. VS Code 확장 탭에서 **Seoul Night**을 검색해 설치합니다. [마켓플레이스](https://marketplace.visualstudio.com/items?itemName=suho-han.seoul-night)에서 바로 설치해도 됩니다.
+2. **Preferences: Color Theme**에서 **Seoul Night**을 고릅니다.
 
-`.vsix` 파일로 설치하려면 명령 팔레트에서 **Extensions: Install from VSIX**를 실행합니다.
+터미널에서는 이렇게 설치합니다.
+
+```bash
+code --install-extension suho-han.seoul-night
+```
+
+`.vsix` 파일은 [릴리스](https://github.com/suho-han/seoul-night-vscode/releases)에 있습니다.
 
 ## 추천 글꼴
 
